@@ -30,7 +30,7 @@ print(dict(record.defaults))
 
 The record names the oda-data version, each indicator and its version, and each table the result read with its release. DAC1 appears because the euro factors come from it. `defaults` lists every default the call relied on. `pydeflate`, `resolvekit`, and `reference_data` name the versions behind the conversion factors, the name lookups, and the bundled groups and crosswalks.
 
-A release token is the file host's ETag or Last-Modified date, so two machines that downloaded the same OECD file hold the same token. The CRS also carries a readable label such as `v20261006`.
+A release token is the file host's ETag or Last-Modified date, so two machines that downloaded the same OECD file hold the same token. The CRS and Multisystem tables also carry a readable label such as `v20261006`.
 
 ## Read what the call computed
 

@@ -56,9 +56,9 @@ class Release:
         downloaded: When the file was downloaded or registered (UTC). It is
             recorded beside the token and is not part of it.
         label_release: The readable release id OECD appends to the dataset's
-            label, such as ``"v20260803"`` for CRS, or ``None`` when the label
-            carries none or the host sent no token to confirm it describes
-            these bytes.
+            label, such as ``"v20260803"`` for CRS and Multisystem, or ``None``
+            when the label carries none, as for DAC1 and DAC2A, or nothing
+            confirmed that it describes these bytes.
     """
 
     token: str
