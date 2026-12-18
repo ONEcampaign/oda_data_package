@@ -301,7 +301,7 @@ Frozen dataclasses.
 - `Provenance.call`: the `Call` the result computed, or `None` for a file written before oda-data recorded it.
 - `Release.token`: the file host's ETag or Last-Modified date, or `sha256:...` for a registered file the host sent no token for.
 - `Release.downloaded`: when the file was downloaded, in UTC.
-- `Release.label_release`: the readable release id, such as `v20261006` for the CRS, or `None`.
+- `Release.label_release`: the readable release id, such as `v20261006`, for the CRS and Multisystem, or `None`.
 - `Call.indicator`, `Call.basis`, `Call.by`, and `Call.allow_partial`: the indicator id, the basis it read (the default when the call named none), the dimensions the result splits by, and whether the call accepted partial values.
 - `Call.years`: the years asked for, sorted, or `None` for every year.
 - `Call.units`: each `Unit`, current USD when the call named none. Empty for a ratio.

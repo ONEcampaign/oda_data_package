@@ -41,6 +41,8 @@ Each table downloads the first time an indicator reads it.
 
 oda-reader converts DAC1, DAC2A, and Multisystem to Parquet once per release, and DuckDB reads only the columns and row groups a call needs, so a CRS call reads a small part of the file.
 
+When the OECD's file server refuses a download, oda-reader fetches an identical copy of the file from ONE's mirror at `bulk.developmentfinance.org` and logs a warning. The copy carries the OECD's release token. It can be older than the OECD's current file, usually by less than a day. Set `ODA_READER_BULK_MIRROR=off` to use the OECD's server alone, and a refused download then raises `DataUnavailableError`.
+
 ## Work offline
 
 Pass `offline=True` to make no network request. Calls read the cached tables whatever their age, and a table missing from the cache raises `OfflineCacheMissError`.

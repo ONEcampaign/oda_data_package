@@ -5,6 +5,15 @@ All notable changes to the oda_data package will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.2] - 2026-12-18
+
+### Fixed
+
+- A call no longer fails when the OECD's file server refuses a download with a Cloudflare challenge, a 403, or a 429. oda-data now requires oda-reader 1.17.0 or later, which fetches an identical copy of the file from ONE's mirror and logs a warning. With oda-reader 1.15 or 1.16 the call raised `DataUnavailableError`. `ODA_READER_BULK_MIRROR=off` turns the mirror off. Values are unchanged.
+- `Release.label_release` holds the Multisystem table's release id, such as `v20261006`, as it does for the CRS. With oda-reader 1.15 or 1.16 it was `None`.
+
+oda-reader keeps a separate cache folder for each of its versions, so the first call after an oda-reader upgrade downloads each table again, and an offline context raises `OfflineCacheMissError` until the new folder is filled.
+
 ## [3.0.1] - 2026-10-28
 
 ### Fixed
