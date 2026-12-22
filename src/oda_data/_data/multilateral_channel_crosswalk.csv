@@ -98,6 +98,8 @@ provider_code,agency_code,provider_name,agency_name,channel_code,status,reason,m
 1011,21,Climate Investment Funds,Strategic Climate Fund - FIP,47135,mapped,,exact,true
 1011,22,Climate Investment Funds,Strategic Climate Fund - PPCR,47135,mapped,,exact,true
 1011,23,Climate Investment Funds,Strategic Climate Fund - SREP,47135,mapped,,exact,true
+1011,24,Climate Investment Funds,Strategic Climate Fund – REI,47135,mapped,,manual,true
+1011,25,Climate Investment Funds,Strategic Climate Fund – NPC,47135,mapped,,manual,true
 1012,1,Adaptation Fund,Adaptation Fund,47111,mapped,,exact,true
 1013,1,Council of Europe Development Bank,Council of Europe Development Bank (CEB),46024,mapped,,exact,true
 1013,2,Council of Europe Development Bank,Migrant and Refugee Fund,46024,mapped,,exact,true
